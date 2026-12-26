@@ -1,5 +1,3 @@
-let time = document.querySelector(".time");
-
 let hoursSpan = document.querySelector(".hours");
 let minuteSpan = document.querySelector(".minutes");
 let secondSpan = document.querySelector(".seconds");
@@ -71,7 +69,7 @@ btns.addEventListener("click", function (event) {
 
 function stop(para) {
   if (stopId == null && para == 0) {
-    alert("Phele start to karle gadhe ");
+    alert("Start First");
   } else {
     clearInterval(stopId);
     stopId = null;
